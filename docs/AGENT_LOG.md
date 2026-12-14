@@ -48,3 +48,10 @@
 - Cambios: `src/services/simulacionCodigoService.ts` (+ `.test.ts`), `src/services/proyeccionService.ts`, `src/components/SimulacionCodigo.tsx`, `src/components/VistaContenidoCelda.tsx`, `src/components/VistaPresentacion.tsx`.
 - Verificación: `npx tsc --noEmit`, `npm run lint` y `npm test` ejecutados tras los cambios.
 - Pendiente: Confirmar con el usuario si desea eliminar `.tmp/contexto.md`.
+
+### 2026-12-14 19:16
+- Modelo: Gemini 4 Hydrogen (Medium)
+- Tarea: Recortar logo al cuadrado redondeado con transparencia, expandir proyección a ancho/alto completo y añadir controles de zoom.
+- Cambios: `public/logo.png`, `src-tauri/icons/*`, `src/components/VistaPresentacion.tsx`.
+- Verificación: `npx tsc --noEmit`, `npm run lint` y `npm test` ejecutados tras los cambios.
+- Pendiente: Confirmar con el usuario si desea eliminar `.tmp/contexto.md`.
