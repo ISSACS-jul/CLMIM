@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-tema='dark-nenufar'] {
+  --clmim-bg: #151922;
+  --clmim-surface: #1b273d;
+  --clmim-surface-2: #22314d;
+  --clmim-border: #314366;
+  --clmim-text: #f1f5f9;
+  --clmim-muted: #9fb0ca;
+  --clmim-accent: #f48fb1;
+  --clmim-accent-text: #151922;
+  --clmim-accent-2: #9ccc65;
+  --clmim-accent-3: #ffe082;
+  --clmim-danger: #e57373;
+  color-scheme: dark;
+}
+
+[data-tema='pastel-nenufar'] {
+  --clmim-bg: #fdf6f8;
+  --clmim-surface: #ffffff;
+  --clmim-surface-2: #f3f8ec;
+  --clmim-border: #e7d4de;
+  --clmim-text: #1b273d;
+  --clmim-muted: #5a6a82;
+  --clmim-accent: #d86b92;
+  --clmim-accent-text: #ffffff;
+  --clmim-accent-2: #689f38;
+  --clmim-accent-3: #f59e0b;
+  --clmim-danger: #c65353;
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--clmim-bg);
+  color: var(--clmim-text);
+}
+
+.clmim-bg {
+  background-color: var(--clmim-bg);
+  color: var(--clmim-text);
+}
+.clmim-surface {
+  background-color: var(--clmim-surface);
+  color: var(--clmim-text);
+}
+.clmim-surface-2 {
+  background-color: var(--clmim-surface-2);
+  color: var(--clmim-text);
+}
+.clmim-border {
+  border-color: var(--clmim-border);
+}
+.clmim-muted {
+  color: var(--clmim-muted);
+}
+.clmim-btn-accent {
+  background-color: var(--clmim-accent);
+  color: var(--clmim-accent-text);
+}
+.clmim-badge-green {
+  background-color: color-mix(in srgb, var(--clmim-accent-2) 18%, transparent);
+  color: var(--clmim-accent-2);
+}
+
+.clmim-markdown h1 {
+  @apply text-2xl font-bold mt-3 mb-2;
+  color: var(--clmim-text);
+}
+.clmim-markdown h2 {
+  @apply text-xl font-semibold mt-3 mb-2;
+  color: var(--clmim-text);
+}
+.clmim-markdown h3 {
+  @apply text-lg font-semibold mt-2 mb-1;
+  color: var(--clmim-text);
+}
+.clmim-markdown p {
+  @apply leading-relaxed mb-2;
+  color: var(--clmim-text);
+}
+.clmim-markdown ul {
+  @apply list-disc pl-6 mb-2 space-y-1;
+  color: var(--clmim-text);
+}
+.clmim-markdown ol {
+  @apply list-decimal pl-6 mb-2 space-y-1;
+  color: var(--clmim-text);
+}
+.clmim-markdown blockquote {
+  @apply border-l-4 px-3 py-2 italic my-2 rounded-r;
+  border-color: var(--clmim-accent);
+  background-color: var(--clmim-surface-2);
+}
+.clmim-markdown code {
+  @apply px-1.5 py-0.5 rounded text-sm font-mono;
+  background-color: var(--clmim-surface-2);
+  color: var(--clmim-accent);
+}
+.clmim-markdown pre {
+  @apply bg-slate-950 text-slate-100 p-3 rounded-lg overflow-x-auto my-2 text-sm;
+}
+.clmim-markdown pre code {
+  @apply bg-transparent text-inherit p-0;
+}
+.clmim-markdown a {
+  color: var(--clmim-accent);
+  @apply underline;
+}

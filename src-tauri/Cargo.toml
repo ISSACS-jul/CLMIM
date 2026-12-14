@@ -1,0 +1,19 @@
+[package]
+name = "clmim"
+version = "0.1.0"
+description = "CLMIM — Cuadernos docentes interactivos con teoría, simulaciones y presentación"
+authors = ["CLMIM"]
+edition = "2021"
+
+[lib]
+name = "clmim_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"

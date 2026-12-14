@@ -1,0 +1,25 @@
+# Dependencias y compilación Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs y temporales
+logs/
+*.log
+npm-debug.log*
+.tmp/
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Archivos de usuario o cuadernos de prueba generados
+*.clmim
+
+# Editores y sistema operativo
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
