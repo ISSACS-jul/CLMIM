@@ -15,10 +15,11 @@ export const CONFIGURACION_POR_DEFECTO: ConfiguracionApp = {
 };
 
 const PORCENTAJES_ESCALA: Record<EscalaInterfaz, string> = {
-  compacta: '90%',
+  compacta: '50%',
   normal: '100%',
-  grande: '112.5%',
-  extra: '125%',
+  grande: '150%',
+  extra: '200%',
+  maxima: '300%',
 };
 
 export function serializarCuaderno(cuaderno: Cuaderno): string {

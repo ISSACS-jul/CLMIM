@@ -34,8 +34,9 @@
 - `src/components/EditorMultimedia.tsx`: Carga de archivos locales o URLs externas de imagen/video.
 - `src/components/SimulacionECharts.tsx`: Renderizado ECharts responsivo y sliders en tiempo real.
 - `src/components/SimulacionCodigo.tsx`: Ejecución aislada (`iframe sandbox`) de simulaciones con código JS, Canvas 2D y ECharts.
-- `src/components/PaginaInicio.tsx`: Biblioteca de inicio con creación, búsqueda y agrupación de cuadernos.
-- `src/components/PanelConfiguracion.tsx`: Barra lateral de configuraciones (temas `dark-nenufar`/`pastel-nenufar`, tamaño de interfaz, importar/exportar `.clmim`).
+- `src/components/PaginaInicio.tsx`: Biblioteca de inicio con barra superior fija, búsqueda, agrupación de cuadernos y lista en filas horizontales.
+- `src/components/PanelConfiguracion.tsx`: Panel lateral `Opciones` (`max-w-2xl`) con secciones planas (temas `dark-nenufar`/`pastel-nenufar`, escala `x0,5`–`x3`, importar/exportar `.clmim`).
+- `src/components/BotonEliminar.tsx`: Botón reutilizable que exige mantener pulsado (900ms) con animación de llenado antes de disparar la eliminación.
 - `src/components/VistaEditorDividido.tsx`: Vista dividida teoría/presentación para el cuaderno activo.
 - `src/components/VistaProyector.tsx`: Vista dedicada para la segunda pantalla/TV (`?modo=proyector`).
 - `src/components/VistaContenidoCelda.tsx`: Renderizado unificado de contenido teórico, simulación o multimedia.

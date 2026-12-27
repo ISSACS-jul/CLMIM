@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import {
+  cargarConfiguracionApp,
   cargarCuadernoLocal,
+  CONFIGURACION_POR_DEFECTO,
   deserializarCuaderno,
+  guardarConfiguracionApp,
   guardarCuadernoLocal,
   serializarCuaderno,
 } from './almacenLocal';
@@ -51,5 +54,17 @@ describe('almacenLocal', () => {
     guardarCuadernoLocal(demo, storage);
     const cargado = cargarCuadernoLocal(storage);
     expect(cargado?.titulo).toBe(demo.titulo);
+  });
+
+  it('persiste la escala maxima y normaliza configuraciones inválidas', () => {
+    const storage = crearMemoriaStorage();
+    guardarConfiguracionApp({ tema: 'pastel-nenufar', escala: 'maxima' }, storage);
+    expect(cargarConfiguracionApp(storage)).toEqual({
+      tema: 'pastel-nenufar',
+      escala: 'maxima',
+    });
+
+    storage.setItem('clmim.configuracion.v1', '{"tema":"otro","escala":"gigante"}');
+    expect(cargarConfiguracionApp(storage)).toEqual(CONFIGURACION_POR_DEFECTO);
   });
 });

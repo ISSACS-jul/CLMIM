@@ -15,7 +15,7 @@ export type PlantillaCodigoSimulacion =
 
 export type TemaAplicacion = 'dark-nenufar' | 'pastel-nenufar';
 
-export type EscalaInterfaz = 'compacta' | 'normal' | 'grande' | 'extra';
+export type EscalaInterfaz = 'compacta' | 'normal' | 'grande' | 'extra' | 'maxima';
 
 export interface ConfiguracionApp {
   tema: TemaAplicacion;

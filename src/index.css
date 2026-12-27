@@ -4,17 +4,19 @@
 
 :root,
 [data-tema='dark-nenufar'] {
-  --clmim-bg: #151922;
-  --clmim-surface: #1b273d;
-  --clmim-surface-2: #22314d;
-  --clmim-border: #314366;
-  --clmim-text: #f1f5f9;
-  --clmim-muted: #9fb0ca;
-  --clmim-accent: #f48fb1;
-  --clmim-accent-text: #151922;
+  --clmim-bg: #151618;
+  --clmim-surface: #1c1e20;
+  --clmim-surface-2: #27292d;
+  --clmim-section: #212326;
+  --clmim-border: #34373b;
+  --clmim-text: #ececea;
+  --clmim-muted: #a6a9ad;
+  --clmim-accent: #f095b2;
+  --clmim-accent-text: #141516;
   --clmim-accent-2: #9ccc65;
   --clmim-accent-3: #ffe082;
-  --clmim-danger: #e57373;
+  --clmim-danger: #e0605a;
+  --clmim-switch-off: #4a4e54;
   color-scheme: dark;
 }
 
@@ -22,6 +24,7 @@
   --clmim-bg: #fdf6f8;
   --clmim-surface: #ffffff;
   --clmim-surface-2: #f3f8ec;
+  --clmim-section: #f7edf1;
   --clmim-border: #e7d4de;
   --clmim-text: #1b273d;
   --clmim-muted: #5a6a82;
@@ -30,12 +33,178 @@
   --clmim-accent-2: #689f38;
   --clmim-accent-3: #f59e0b;
   --clmim-danger: #c65353;
+  --clmim-switch-off: #cbd5e1;
   color-scheme: light;
 }
 
-body {
+html,
+body,
+#root {
   background-color: var(--clmim-bg);
   color: var(--clmim-text);
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: 'Atkinson Hyperlegible', system-ui, sans-serif;
+}
+
+[class*='shadow'] {
+  box-shadow: none !important;
+}
+
+.rounded-xl,
+.rounded-2xl,
+.rounded-3xl {
+  border-radius: 8px;
+}
+
+@layer base {
+  button,
+  input,
+  select,
+  textarea {
+    border-radius: 6px;
+  }
+}
+
+button {
+  transition: transform 0.12s ease, filter 0.15s, background-color 0.15s, color 0.15s;
+}
+
+button:not(:disabled):hover {
+  filter: brightness(1.1);
+}
+
+button:not(:disabled):active {
+  transform: scale(0.96);
+}
+
+.mim-barra {
+  min-height: 56px;
+  height: 56px;
+  padding: 0 16px;
+  margin: 0;
+  background-color: var(--clmim-surface);
+  border: 0;
+  border-bottom: 3px solid var(--clmim-accent);
+  border-radius: 0;
+  flex-wrap: nowrap;
+}
+
+.mim-id {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.mim-id strong {
+  font-size: 15px;
+}
+
+.mim-id span {
+  color: var(--clmim-muted);
+}
+
+.mim-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+}
+
+.mim-barra button {
+  height: 34px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.mim-fila {
+  border-width: 0 0 1px;
+  border-style: solid;
+  border-color: var(--clmim-border);
+  border-radius: 0;
+  background-color: transparent;
+  padding: 16px 8px;
+  transition: background-color 0.15s;
+}
+
+.mim-fila:hover {
+  background-color: var(--clmim-surface);
+}
+
+.mim-cajon {
+  background-color: var(--clmim-surface);
+  border-radius: 0;
+  border-width: 0 0 0 1px;
+  animation: mim-entra 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.mim-cajon .mim-seccion {
+  background-color: var(--clmim-section);
+  border: 0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.mim-manteniendo {
+  background: linear-gradient(var(--clmim-danger), var(--clmim-danger)) left / 0 100% no-repeat !important;
+  animation: mim-llenar 0.9s linear forwards !important;
+  color: #ffffff !important;
+}
+
+input[type='checkbox'] {
+  appearance: none;
+  width: 34px;
+  height: 20px;
+  border-radius: 99px;
+  background: radial-gradient(circle, #ffffff 62%, transparent 66%) left 2px center / 16px 16px
+      no-repeat,
+    var(--clmim-switch-off);
+  cursor: pointer;
+  flex: none;
+  transition: background-position 0.35s cubic-bezier(0.3, 1.8, 0.5, 1), background-color 0.2s;
+}
+
+input[type='checkbox']:checked {
+  background-position: left 16px center;
+  background-color: var(--clmim-accent);
+}
+
+input[type='search'],
+input[placeholder^='Buscar'] {
+  transition: box-shadow 0.2s, transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+
+input[type='search']:focus,
+input[placeholder^='Buscar']:focus {
+  transform: scaleX(1.01);
+  box-shadow: 0 0 0 2px var(--clmim-accent);
+}
+
+@keyframes mim-entra {
+  0% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes mim-llenar {
+  to {
+    background-size: 100% 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
 
 .clmim-bg {

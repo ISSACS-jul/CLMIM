@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { ArrowDown, ArrowUp, CheckSquare, Eye, Pencil, Presentation, Square, Trash2 } from 'lucide-react';
+import { ArrowDown, ArrowUp, CheckSquare, Eye, Pencil, Presentation, Square } from 'lucide-react';
 import type { CeldaCuaderno, RecursoCuaderno, TipoCelda } from '../types/cuaderno';
+import { BotonEliminar } from './BotonEliminar';
 import { EditorMultimedia } from './EditorMultimedia';
 import { EditorSimulacion } from './EditorSimulacion';
 import { VistaContenidoCelda } from './VistaContenidoCelda';
@@ -63,9 +64,7 @@ function BotonesCabecera({
       <button type="button" disabled={esUltima} onClick={() => onMover('abajo')} aria-label="Bajar celda" className="clmim-muted rounded p-1 hover:opacity-80 disabled:opacity-30">
         <ArrowDown className="h-4 w-4" />
       </button>
-      <button type="button" onClick={onEliminar} aria-label="Eliminar celda" className="rounded p-1 text-rose-400 hover:opacity-80">
-        <Trash2 className="h-4 w-4" />
-      </button>
+      <BotonEliminar titulo="Eliminar celda" className="p-1" onEliminar={onEliminar} />
     </div>
   );
 }

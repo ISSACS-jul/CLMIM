@@ -6,7 +6,8 @@ import { App } from './App';
 describe('App smoke test', () => {
   it('renderiza la página de inicio con biblioteca de cuadernos sin errores', () => {
     const html = renderToString(createElement(App));
-    expect(html).toContain('CLMIM — Mis Cuadernos');
+    expect(html).toContain('CLMIM');
+    expect(html).toContain('/ Mis cuadernos');
     expect(html).toContain('Nuevo cuaderno');
   });
 });

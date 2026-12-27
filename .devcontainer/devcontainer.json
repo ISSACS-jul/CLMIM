@@ -20,5 +20,5 @@
   },
   "forwardPorts": [1420],
   "postCreateCommand": "npm install",
-  "remoteUser": "vscode"
+  "remoteUser": "node"
 }

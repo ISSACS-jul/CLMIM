@@ -18,9 +18,9 @@ RUN apt-get update && export DEBIAN_FRONTEND=noninteractive \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
-USER vscode
+USER node
 
 RUN curl https://sh.rustup.rs -sSf | sh -s -- -y --default-toolchain stable \
-    && /home/vscode/.cargo/bin/rustup component add clippy rustfmt
+    && /home/node/.cargo/bin/rustup component add clippy rustfmt
 
-ENV PATH="/home/vscode/.cargo/bin:${PATH}"
+ENV PATH="/home/node/.cargo/bin:${PATH}"

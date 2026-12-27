@@ -55,3 +55,10 @@
 - Cambios: `public/logo.png`, `src-tauri/icons/*`, `src/components/VistaPresentacion.tsx`.
 - Verificación: `npx tsc --noEmit`, `npm run lint` y `npm test` ejecutados tras los cambios.
 - Pendiente: Confirmar con el usuario si desea eliminar `.tmp/contexto.md`.
+
+### 2026-12-27 15:25
+- Modelo: no indicado
+- Tarea: Aplicar estética y distribución de `Plantilla.html` (paleta, tipografía, barra superior, filas en Inicio, panel Opciones y escalado `x0,5`–`x3`).
+- Cambios: `index.html`, `src/index.css`, `src/types/cuaderno.ts`, `src/services/almacenLocal.ts` (+ `.test.ts`), `src/components/BotonEliminar.tsx`, `src/components/PanelConfiguracion.tsx`, `src/components/PaginaInicio.tsx`, `src/components/BarraSuperior.tsx`, `src/components/EditorCelda.tsx`, `src/App.test.ts`, `docs/02-MAPA-DE-ARCHIVOS.md`.
+- Verificación: `npx tsc --noEmit` (OK), `npm run lint` (OK), `npm test` (8 archivos, 25 pruebas OK).
+- Pendiente: Confirmar con el usuario si desea eliminar `.tmp/contexto.md`.
